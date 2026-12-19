@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>MouseSail</string>
+<key>CFBundleExecutable</key><string>MouseSail</string>
+<key>CFBundleIdentifier</key><string>app.mousesail.MouseSail</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleIconFile</key><string>MouseSail.icns</string>
+<key>LSMinimumSystemVersion</key><string>27.0</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
